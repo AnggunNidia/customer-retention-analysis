@@ -63,10 +63,10 @@ Seluruh proses pembersihan dan pemodelan data dilakukan di **PostgreSQL** sebelu
 ## 📊 Pratinjau Dashboard Power BI
 
 ### Halaman 1: Executive Performance & Delivery Impact
-![Halaman 1 Dashboard](dashboard/page1_executive_overview.png)
+![Halaman 1 Dashboard](Olist%20RFM/Dashboard/page1_executive_overview.png)
 
 ### Halaman 2: Customer Retention & RFM Segmentation
-![Halaman 2 Dashboard](dashboard/page2_rfm_segmentation.png)
+![Halaman 2 Dashboard](Olist%20RFM/Dashboard/page2_rfm_segmentation.png)
 
 ---
 
